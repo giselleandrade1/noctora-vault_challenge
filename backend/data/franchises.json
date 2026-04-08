@@ -1,0 +1,270 @@
+[
+  {
+    "id": 1,
+    "name": "A Bela e a Fera",
+    "slug": "a-bela-e-a-fera",
+    "totalMovies": 2,
+    "alphabeticalGroup": "A",
+    "featuredMovieId": 40,
+    "categories": [
+      "familia",
+      "fantasia"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "A Freira",
+    "slug": "a-freira",
+    "totalMovies": 2,
+    "alphabeticalGroup": "A",
+    "featuredMovieId": 52,
+    "categories": [
+      "terror-sobrenatural"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "A Nova Cinderela",
+    "slug": "a-nova-cinderela",
+    "totalMovies": 1,
+    "alphabeticalGroup": "A",
+    "featuredMovieId": 43,
+    "categories": [
+      "comedia"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "A Nova Onda do Imperador",
+    "slug": "a-nova-onda-do-imperador",
+    "totalMovies": 2,
+    "alphabeticalGroup": "A",
+    "featuredMovieId": 44,
+    "categories": [
+      "animacao"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "A Princesa e o Sapo",
+    "slug": "a-princesa-e-o-sapo",
+    "totalMovies": 1,
+    "alphabeticalGroup": "A",
+    "featuredMovieId": 42,
+    "categories": [
+      "familia"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "A Saga Crepusculo",
+    "slug": "a-saga-crepusculo",
+    "totalMovies": 5,
+    "alphabeticalGroup": "A",
+    "featuredMovieId": 12,
+    "categories": [
+      "romance"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Annabelle",
+    "slug": "annabelle",
+    "totalMovies": 3,
+    "alphabeticalGroup": "A",
+    "featuredMovieId": 49,
+    "categories": [
+      "terror-sobrenatural"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "As Branquelas",
+    "slug": "as-branquelas",
+    "totalMovies": 1,
+    "alphabeticalGroup": "A",
+    "featuredMovieId": 81,
+    "categories": [
+      "comedia"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "As Cronicas de Narnia",
+    "slug": "as-cronicas-de-narnia",
+    "totalMovies": 3,
+    "alphabeticalGroup": "A",
+    "featuredMovieId": 76,
+    "categories": [
+      "fantasia"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Atividade Paranormal",
+    "slug": "atividade-paranormal",
+    "totalMovies": 7,
+    "alphabeticalGroup": "A",
+    "featuredMovieId": 67,
+    "categories": [
+      "terror-sobrenatural"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Branca de Neve",
+    "slug": "branca-de-neve",
+    "totalMovies": 3,
+    "alphabeticalGroup": "B",
+    "featuredMovieId": 38,
+    "categories": [
+      "fantasia",
+      "familia"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Camp Rock",
+    "slug": "camp-rock",
+    "totalMovies": 2,
+    "alphabeticalGroup": "C",
+    "featuredMovieId": 30,
+    "categories": [
+      "comedia"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Como Treinar o Seu Dragao",
+    "slug": "como-treinar-o-seu-dragao",
+    "totalMovies": 3,
+    "alphabeticalGroup": "C",
+    "featuredMovieId": 24,
+    "categories": [
+      "animacao"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Harry Potter",
+    "slug": "harry-potter",
+    "totalMovies": 8,
+    "alphabeticalGroup": "H",
+    "featuredMovieId": 2,
+    "categories": [
+      "fantasia"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Homem-Aranha",
+    "slug": "homem-aranha",
+    "totalMovies": 10,
+    "alphabeticalGroup": "H",
+    "featuredMovieId": 14,
+    "categories": [
+      "aventura",
+      "animacao"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Hotel Transilvania",
+    "slug": "hotel-transilvania",
+    "totalMovies": 4,
+    "alphabeticalGroup": "H",
+    "featuredMovieId": 77,
+    "categories": [
+      "animacao"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Inatividade Paranormal",
+    "slug": "inatividade-paranormal",
+    "totalMovies": 2,
+    "alphabeticalGroup": "I",
+    "featuredMovieId": 65,
+    "categories": [
+      "comedia"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Invocacao do Mal",
+    "slug": "invocacao-do-mal",
+    "totalMovies": 3,
+    "alphabeticalGroup": "I",
+    "featuredMovieId": 46,
+    "categories": [
+      "terror-sobrenatural"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Malevola",
+    "slug": "malevola",
+    "totalMovies": 2,
+    "alphabeticalGroup": "M",
+    "featuredMovieId": 35,
+    "categories": [
+      "fantasia"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Mulan",
+    "slug": "mulan",
+    "totalMovies": 3,
+    "alphabeticalGroup": "M",
+    "featuredMovieId": 27,
+    "categories": [
+      "familia",
+      "aventura"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Panico",
+    "slug": "panico",
+    "totalMovies": 6,
+    "alphabeticalGroup": "P",
+    "featuredMovieId": 54,
+    "categories": [
+      "horror-teen"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Programa de Protecao para Princesas",
+    "slug": "programa-de-protecao-para-princesas",
+    "totalMovies": 1,
+    "alphabeticalGroup": "P",
+    "featuredMovieId": 34,
+    "categories": [
+      "comedia"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Teen Beach Movie",
+    "slug": "teen-beach-movie",
+    "totalMovies": 2,
+    "alphabeticalGroup": "T",
+    "featuredMovieId": 33,
+    "categories": [
+      "comedia"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Todo Mundo em Panico",
+    "slug": "todo-mundo-em-panico",
+    "totalMovies": 5,
+    "alphabeticalGroup": "T",
+    "featuredMovieId": 60,
+    "categories": [
+      "comedia"
+    ]
+  }
+]

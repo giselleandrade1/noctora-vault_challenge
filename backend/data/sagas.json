@@ -1,0 +1,728 @@
+[
+  {
+    "id": 1,
+    "name": "A Bela e a Fera",
+    "franchise": "A Bela e a Fera",
+    "totalMovies": 2,
+    "firstReleaseYear": 1991,
+    "lastReleaseYear": 2017,
+    "movies": [
+      {
+        "id": 40,
+        "title": "A Bela e a Fera",
+        "chronologyOrder": 1,
+        "releaseYear": 1991
+      },
+      {
+        "id": 41,
+        "title": "A Bela e a Fera",
+        "chronologyOrder": 2,
+        "releaseYear": 2017
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "A Freira",
+    "franchise": "A Freira",
+    "totalMovies": 2,
+    "firstReleaseYear": 2018,
+    "lastReleaseYear": 2023,
+    "movies": [
+      {
+        "id": 52,
+        "title": "A Freira",
+        "chronologyOrder": 1,
+        "releaseYear": 2018
+      },
+      {
+        "id": 53,
+        "title": "A Freira 2",
+        "chronologyOrder": 2,
+        "releaseYear": 2023
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "A Nova Cinderela",
+    "franchise": "A Nova Cinderela",
+    "totalMovies": 1,
+    "firstReleaseYear": 2004,
+    "lastReleaseYear": 2004,
+    "movies": [
+      {
+        "id": 43,
+        "title": "A Nova Cinderela",
+        "chronologyOrder": 1,
+        "releaseYear": 2004
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "A Nova Onda do Imperador",
+    "franchise": "A Nova Onda do Imperador",
+    "totalMovies": 2,
+    "firstReleaseYear": 2000,
+    "lastReleaseYear": 2005,
+    "movies": [
+      {
+        "id": 44,
+        "title": "A Nova Onda do Imperador",
+        "chronologyOrder": 1,
+        "releaseYear": 2000
+      },
+      {
+        "id": 45,
+        "title": "A Nova Onda do Kronk",
+        "chronologyOrder": 2,
+        "releaseYear": 2005
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "A Princesa e o Sapo",
+    "franchise": "A Princesa e o Sapo",
+    "totalMovies": 1,
+    "firstReleaseYear": 2009,
+    "lastReleaseYear": 2009,
+    "movies": [
+      {
+        "id": 42,
+        "title": "A Princesa e o Sapo",
+        "chronologyOrder": 1,
+        "releaseYear": 2009
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "A Saga Crepusculo",
+    "franchise": "A Saga Crepusculo",
+    "totalMovies": 5,
+    "firstReleaseYear": 2008,
+    "lastReleaseYear": 2012,
+    "movies": [
+      {
+        "id": 9,
+        "title": "Crepusculo",
+        "chronologyOrder": 1,
+        "releaseYear": 2008
+      },
+      {
+        "id": 10,
+        "title": "Lua Nova",
+        "chronologyOrder": 2,
+        "releaseYear": 2009
+      },
+      {
+        "id": 11,
+        "title": "Eclipse",
+        "chronologyOrder": 3,
+        "releaseYear": 2010
+      },
+      {
+        "id": 12,
+        "title": "Amanhecer - Parte 1",
+        "chronologyOrder": 4,
+        "releaseYear": 2011
+      },
+      {
+        "id": 13,
+        "title": "Amanhecer - Parte 2",
+        "chronologyOrder": 5,
+        "releaseYear": 2012
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Annabelle",
+    "franchise": "Annabelle",
+    "totalMovies": 3,
+    "firstReleaseYear": 2014,
+    "lastReleaseYear": 2019,
+    "movies": [
+      {
+        "id": 49,
+        "title": "Annabelle",
+        "chronologyOrder": 1,
+        "releaseYear": 2014
+      },
+      {
+        "id": 50,
+        "title": "Annabelle 2: A Criacao do Mal",
+        "chronologyOrder": 2,
+        "releaseYear": 2017
+      },
+      {
+        "id": 51,
+        "title": "Annabelle 3: De Volta para Casa",
+        "chronologyOrder": 3,
+        "releaseYear": 2019
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "As Branquelas",
+    "franchise": "As Branquelas",
+    "totalMovies": 1,
+    "firstReleaseYear": 2004,
+    "lastReleaseYear": 2004,
+    "movies": [
+      {
+        "id": 81,
+        "title": "As Branquelas",
+        "chronologyOrder": 1,
+        "releaseYear": 2004
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "As Cronicas de Narnia",
+    "franchise": "As Cronicas de Narnia",
+    "totalMovies": 3,
+    "firstReleaseYear": 2005,
+    "lastReleaseYear": 2010,
+    "movies": [
+      {
+        "id": 74,
+        "title": "As Cronicas de Narnia: O Leao, a Feiticeira e o Guarda-Roupa",
+        "chronologyOrder": 1,
+        "releaseYear": 2005
+      },
+      {
+        "id": 75,
+        "title": "As Cronicas de Narnia: Principe Caspian",
+        "chronologyOrder": 2,
+        "releaseYear": 2008
+      },
+      {
+        "id": 76,
+        "title": "As Cronicas de Narnia: A Viagem do Peregrino da Alvorada",
+        "chronologyOrder": 3,
+        "releaseYear": 2010
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Atividade Paranormal",
+    "franchise": "Atividade Paranormal",
+    "totalMovies": 7,
+    "firstReleaseYear": 2007,
+    "lastReleaseYear": 2021,
+    "movies": [
+      {
+        "id": 67,
+        "title": "Atividade Paranormal",
+        "chronologyOrder": 1,
+        "releaseYear": 2007
+      },
+      {
+        "id": 68,
+        "title": "Atividade Paranormal 2",
+        "chronologyOrder": 2,
+        "releaseYear": 2010
+      },
+      {
+        "id": 69,
+        "title": "Atividade Paranormal 3",
+        "chronologyOrder": 3,
+        "releaseYear": 2011
+      },
+      {
+        "id": 70,
+        "title": "Atividade Paranormal 4",
+        "chronologyOrder": 4,
+        "releaseYear": 2012
+      },
+      {
+        "id": 71,
+        "title": "Atividade Paranormal: Marcados pelo Mal",
+        "chronologyOrder": 5,
+        "releaseYear": 2014
+      },
+      {
+        "id": 72,
+        "title": "Atividade Paranormal: Dimensao Fantasma",
+        "chronologyOrder": 6,
+        "releaseYear": 2015
+      },
+      {
+        "id": 73,
+        "title": "Atividade Paranormal: Ente Proximo",
+        "chronologyOrder": 7,
+        "releaseYear": 2021
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Branca de Neve",
+    "franchise": "Branca de Neve",
+    "totalMovies": 3,
+    "firstReleaseYear": 1937,
+    "lastReleaseYear": 2016,
+    "movies": [
+      {
+        "id": 37,
+        "title": "Branca de Neve e os Sete Anoes",
+        "chronologyOrder": 1,
+        "releaseYear": 1937
+      },
+      {
+        "id": 38,
+        "title": "Branca de Neve e o Cacador",
+        "chronologyOrder": 2,
+        "releaseYear": 2012
+      },
+      {
+        "id": 39,
+        "title": "O Cacador e a Rainha do Gelo",
+        "chronologyOrder": 3,
+        "releaseYear": 2016
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Camp Rock",
+    "franchise": "Camp Rock",
+    "totalMovies": 2,
+    "firstReleaseYear": 2008,
+    "lastReleaseYear": 2010,
+    "movies": [
+      {
+        "id": 30,
+        "title": "Camp Rock",
+        "chronologyOrder": 1,
+        "releaseYear": 2008
+      },
+      {
+        "id": 31,
+        "title": "Camp Rock 2: The Final Jam",
+        "chronologyOrder": 2,
+        "releaseYear": 2010
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Como Treinar o Seu Dragao",
+    "franchise": "Como Treinar o Seu Dragao",
+    "totalMovies": 3,
+    "firstReleaseYear": 2010,
+    "lastReleaseYear": 2019,
+    "movies": [
+      {
+        "id": 24,
+        "title": "Como Treinar o Seu Dragao",
+        "chronologyOrder": 1,
+        "releaseYear": 2010
+      },
+      {
+        "id": 25,
+        "title": "Como Treinar o Seu Dragao 2",
+        "chronologyOrder": 2,
+        "releaseYear": 2014
+      },
+      {
+        "id": 26,
+        "title": "Como Treinar o Seu Dragao 3",
+        "chronologyOrder": 3,
+        "releaseYear": 2019
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Harry Potter",
+    "franchise": "Harry Potter",
+    "totalMovies": 8,
+    "firstReleaseYear": 2001,
+    "lastReleaseYear": 2011,
+    "movies": [
+      {
+        "id": 1,
+        "title": "Harry Potter e a Pedra Filosofal",
+        "chronologyOrder": 1,
+        "releaseYear": 2001
+      },
+      {
+        "id": 2,
+        "title": "Harry Potter e a Camara Secreta",
+        "chronologyOrder": 2,
+        "releaseYear": 2002
+      },
+      {
+        "id": 3,
+        "title": "Harry Potter e o Prisioneiro de Azkaban",
+        "chronologyOrder": 3,
+        "releaseYear": 2004
+      },
+      {
+        "id": 4,
+        "title": "Harry Potter e o Calice de Fogo",
+        "chronologyOrder": 4,
+        "releaseYear": 2005
+      },
+      {
+        "id": 5,
+        "title": "Harry Potter e a Ordem da Fenix",
+        "chronologyOrder": 5,
+        "releaseYear": 2007
+      },
+      {
+        "id": 6,
+        "title": "Harry Potter e o Enigma do Principe",
+        "chronologyOrder": 6,
+        "releaseYear": 2009
+      },
+      {
+        "id": 7,
+        "title": "Harry Potter e as Reliquias da Morte - Parte 1",
+        "chronologyOrder": 7,
+        "releaseYear": 2010
+      },
+      {
+        "id": 8,
+        "title": "Harry Potter e as Reliquias da Morte - Parte 2",
+        "chronologyOrder": 8,
+        "releaseYear": 2011
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Homem-Aranha",
+    "franchise": "Homem-Aranha",
+    "totalMovies": 10,
+    "firstReleaseYear": 2002,
+    "lastReleaseYear": 2023,
+    "movies": [
+      {
+        "id": 14,
+        "title": "Homem-Aranha",
+        "chronologyOrder": 1,
+        "releaseYear": 2002
+      },
+      {
+        "id": 15,
+        "title": "Homem-Aranha 2",
+        "chronologyOrder": 2,
+        "releaseYear": 2004
+      },
+      {
+        "id": 16,
+        "title": "Homem-Aranha 3",
+        "chronologyOrder": 3,
+        "releaseYear": 2007
+      },
+      {
+        "id": 17,
+        "title": "O Espetacular Homem-Aranha",
+        "chronologyOrder": 4,
+        "releaseYear": 2012
+      },
+      {
+        "id": 18,
+        "title": "O Espetacular Homem-Aranha 2",
+        "chronologyOrder": 5,
+        "releaseYear": 2014
+      },
+      {
+        "id": 19,
+        "title": "Homem-Aranha: De Volta ao Lar",
+        "chronologyOrder": 6,
+        "releaseYear": 2017
+      },
+      {
+        "id": 20,
+        "title": "Homem-Aranha: Longe de Casa",
+        "chronologyOrder": 7,
+        "releaseYear": 2019
+      },
+      {
+        "id": 21,
+        "title": "Homem-Aranha: Sem Volta para Casa",
+        "chronologyOrder": 8,
+        "releaseYear": 2021
+      },
+      {
+        "id": 22,
+        "title": "Homem-Aranha no Aranhaverso",
+        "chronologyOrder": 9,
+        "releaseYear": 2018
+      },
+      {
+        "id": 23,
+        "title": "Homem-Aranha: Atraves do Aranhaverso",
+        "chronologyOrder": 10,
+        "releaseYear": 2023
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Hotel Transilvania",
+    "franchise": "Hotel Transilvania",
+    "totalMovies": 4,
+    "firstReleaseYear": 2012,
+    "lastReleaseYear": 2022,
+    "movies": [
+      {
+        "id": 77,
+        "title": "Hotel Transilvania",
+        "chronologyOrder": 1,
+        "releaseYear": 2012
+      },
+      {
+        "id": 78,
+        "title": "Hotel Transilvania 2",
+        "chronologyOrder": 2,
+        "releaseYear": 2015
+      },
+      {
+        "id": 79,
+        "title": "Hotel Transilvania 3: Ferias Monstruosas",
+        "chronologyOrder": 3,
+        "releaseYear": 2018
+      },
+      {
+        "id": 80,
+        "title": "Hotel Transilvania: Transformonstrao",
+        "chronologyOrder": 4,
+        "releaseYear": 2022
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Inatividade Paranormal",
+    "franchise": "Inatividade Paranormal",
+    "totalMovies": 2,
+    "firstReleaseYear": 2013,
+    "lastReleaseYear": 2014,
+    "movies": [
+      {
+        "id": 65,
+        "title": "Inatividade Paranormal",
+        "chronologyOrder": 1,
+        "releaseYear": 2013
+      },
+      {
+        "id": 66,
+        "title": "Inatividade Paranormal 2",
+        "chronologyOrder": 2,
+        "releaseYear": 2014
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Invocacao do Mal",
+    "franchise": "Invocacao do Mal",
+    "totalMovies": 3,
+    "firstReleaseYear": 2013,
+    "lastReleaseYear": 2021,
+    "movies": [
+      {
+        "id": 46,
+        "title": "Invocacao do Mal",
+        "chronologyOrder": 1,
+        "releaseYear": 2013
+      },
+      {
+        "id": 47,
+        "title": "Invocacao do Mal 2",
+        "chronologyOrder": 2,
+        "releaseYear": 2016
+      },
+      {
+        "id": 48,
+        "title": "Invocacao do Mal 3: A Ordem do Demonio",
+        "chronologyOrder": 3,
+        "releaseYear": 2021
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Malevola",
+    "franchise": "Malevola",
+    "totalMovies": 2,
+    "firstReleaseYear": 2014,
+    "lastReleaseYear": 2019,
+    "movies": [
+      {
+        "id": 35,
+        "title": "Malevola",
+        "chronologyOrder": 1,
+        "releaseYear": 2014
+      },
+      {
+        "id": 36,
+        "title": "Malevola: Dona do Mal",
+        "chronologyOrder": 2,
+        "releaseYear": 2019
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Mulan",
+    "franchise": "Mulan",
+    "totalMovies": 3,
+    "firstReleaseYear": 1998,
+    "lastReleaseYear": 2020,
+    "movies": [
+      {
+        "id": 27,
+        "title": "Mulan",
+        "chronologyOrder": 1,
+        "releaseYear": 1998
+      },
+      {
+        "id": 28,
+        "title": "Mulan II",
+        "chronologyOrder": 2,
+        "releaseYear": 2004
+      },
+      {
+        "id": 29,
+        "title": "Mulan",
+        "chronologyOrder": 3,
+        "releaseYear": 2020
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Panico",
+    "franchise": "Panico",
+    "totalMovies": 6,
+    "firstReleaseYear": 1996,
+    "lastReleaseYear": 2023,
+    "movies": [
+      {
+        "id": 54,
+        "title": "Panico",
+        "chronologyOrder": 1,
+        "releaseYear": 1996
+      },
+      {
+        "id": 55,
+        "title": "Panico 2",
+        "chronologyOrder": 2,
+        "releaseYear": 1997
+      },
+      {
+        "id": 56,
+        "title": "Panico 3",
+        "chronologyOrder": 3,
+        "releaseYear": 2000
+      },
+      {
+        "id": 57,
+        "title": "Panico 4",
+        "chronologyOrder": 4,
+        "releaseYear": 2011
+      },
+      {
+        "id": 58,
+        "title": "Panico",
+        "chronologyOrder": 5,
+        "releaseYear": 2022
+      },
+      {
+        "id": 59,
+        "title": "Panico VI",
+        "chronologyOrder": 6,
+        "releaseYear": 2023
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Programa de Protecao para Princesas",
+    "franchise": "Programa de Protecao para Princesas",
+    "totalMovies": 1,
+    "firstReleaseYear": 2009,
+    "lastReleaseYear": 2009,
+    "movies": [
+      {
+        "id": 34,
+        "title": "Programa de Protecao para Princesas",
+        "chronologyOrder": 1,
+        "releaseYear": 2009
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Teen Beach Movie",
+    "franchise": "Teen Beach Movie",
+    "totalMovies": 2,
+    "firstReleaseYear": 2013,
+    "lastReleaseYear": 2015,
+    "movies": [
+      {
+        "id": 32,
+        "title": "Teen Beach Movie",
+        "chronologyOrder": 1,
+        "releaseYear": 2013
+      },
+      {
+        "id": 33,
+        "title": "Teen Beach 2",
+        "chronologyOrder": 2,
+        "releaseYear": 2015
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Todo Mundo em Panico",
+    "franchise": "Todo Mundo em Panico",
+    "totalMovies": 5,
+    "firstReleaseYear": 2000,
+    "lastReleaseYear": 2013,
+    "movies": [
+      {
+        "id": 60,
+        "title": "Todo Mundo em Panico",
+        "chronologyOrder": 1,
+        "releaseYear": 2000
+      },
+      {
+        "id": 61,
+        "title": "Todo Mundo em Panico 2",
+        "chronologyOrder": 2,
+        "releaseYear": 2001
+      },
+      {
+        "id": 62,
+        "title": "Todo Mundo em Panico 3",
+        "chronologyOrder": 3,
+        "releaseYear": 2003
+      },
+      {
+        "id": 63,
+        "title": "Todo Mundo em Panico 4",
+        "chronologyOrder": 4,
+        "releaseYear": 2006
+      },
+      {
+        "id": 64,
+        "title": "Todo Mundo em Panico 5",
+        "chronologyOrder": 5,
+        "releaseYear": 2013
+      }
+    ]
+  }
+]

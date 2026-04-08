@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "slug": "terror-sobrenatural",
+    "name": "Terror Sobrenatural",
+    "color": "#4C1D95"
+  },
+  {
+    "id": 2,
+    "slug": "terror-psicologico",
+    "name": "Terror Psicologico",
+    "color": "#7E2553"
+  },
+  {
+    "id": 3,
+    "slug": "horror-classico",
+    "name": "Horror Classico",
+    "color": "#6B1D4F"
+  },
+  {
+    "id": 4,
+    "slug": "horror-teen",
+    "name": "Horror Teen",
+    "color": "#9D174D"
+  },
+  {
+    "id": 5,
+    "slug": "fantasia",
+    "name": "Fantasia",
+    "color": "#A855F7"
+  },
+  {
+    "id": 6,
+    "slug": "romance",
+    "name": "Romance",
+    "color": "#C026D3"
+  },
+  {
+    "id": 7,
+    "slug": "aventura",
+    "name": "Aventura",
+    "color": "#4338CA"
+  },
+  {
+    "id": 8,
+    "slug": "animacao",
+    "name": "Animacao",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": 9,
+    "slug": "familia",
+    "name": "Familia",
+    "color": "#A78BFA"
+  },
+  {
+    "id": 10,
+    "slug": "suspense",
+    "name": "Suspense",
+    "color": "#6D28D9"
+  },
+  {
+    "id": 11,
+    "slug": "comedia",
+    "name": "Comedia",
+    "color": "#7C3AED"
+  },
+  {
+    "id": 12,
+    "slug": "saga-franquia",
+    "name": "Saga / Franquia",
+    "color": "#5B21B6"
+  }
+]
