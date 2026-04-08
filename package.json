@@ -1,0 +1,23 @@
+{
+  "name": "noctora-vault",
+  "version": "1.0.0",
+  "description": "Biblioteca premium fullstack de recomendação de filmes com foco em terror, fantasia e sagas icônicas.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js"
+  },
+  "keywords": [
+    "movies",
+    "horror",
+    "fullstack",
+    "express",
+    "vanilla-js"
+  ],
+  "author": "Noctora Vault",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
