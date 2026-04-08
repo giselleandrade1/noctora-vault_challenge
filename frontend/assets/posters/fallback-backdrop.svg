@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Fallback backdrop</title>
+  <desc id="desc">Backdrop placeholder for missing movie artwork</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="45%" stop-color="#1b102d"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </linearGradient>
+    <radialGradient id="r1" cx="25%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="r2" cx="82%" cy="22%" r="38%">
+      <stop offset="0%" stop-color="#e879f9" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#e879f9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#r1)"/>
+  <rect width="1600" height="900" fill="url(#r2)"/>
+  <g opacity="0.35" stroke="#fff" stroke-width="2">
+    <path d="M0 720h1600"/>
+    <path d="M0 600h1600"/>
+    <path d="M0 480h1600"/>
+  </g>
+  <text x="96" y="134" fill="#f5f3ff" font-family="Cinzel, Georgia, serif" font-size="76" font-weight="700">Noctora Vault</text>
+  <text x="96" y="190" fill="#d8d2ea" font-family="Manrope, Arial, sans-serif" font-size="30">Backdrop indisponível - fallback local</text>
+</svg>

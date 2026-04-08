@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noctora Vault | Banco de Pôsters</title>
+    <meta name="description"
+        content="Painel interno para conferência e organização do acervo de pôsters do Noctora Vault." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Manrope:wght@400;500;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/themes.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+    <header class="site-header glass compact-header"><a href="index.html" class="brand">Noctora Vault</a>
+        <nav class="site-nav"><a href="index.html">Home</a><a href="catalog.html">Catálogo</a><a
+                href="sagas.html">Sagas</a><a href="posters.html" aria-current="page">Pôsters</a><a
+                href="about.html">Sobre</a></nav>
+        
+    </header>
+    <main class="section container poster-bank-page">
+        <div class="section-heading">
+            <h1>Banco de Pôsters</h1>
+            <p>Conferência visual do acervo com caminho local, origem e status de cada imagem.</p>
+        </div>
+        <section class="info-panel poster-bank-summary">
+            <div><strong id="poster-total">0</strong><span>títulos cadastrados</span></div>
+            <div><strong id="poster-remoto">0</strong><span>imagens remotas</span></div>
+            <div><strong id="poster-local">0</strong><span>arquivos locais planejados</span></div>
+        </section>
+        <form class="filter-bar poster-bank-filter" id="poster-search-form"><input type="search" id="poster-search"
+                name="q" placeholder="Buscar por título, franquia ou caminho" /><select id="poster-status"
+                aria-label="Filtrar por status">
+                <option value="">Todos os status</option>
+                <option value="remote">Remoto</option>
+                <option value="planned-local">Local planejado</option>
+                <option value="fallback">Fallback</option>
+            </select><button class="btn btn-primary" type="submit">Filtrar</button><button class="btn btn-ghost"
+                id="poster-clear" type="button">Limpar</button></form>
+        <p class="poster-results-caption" id="poster-results-caption" aria-live="polite"></p>
+        <div class="poster-bank-grid" id="poster-bank-grid"></div>
+    </main>
+    <script type="module" src="js/poster-bank.js"></script>
+</body>
+
+</html>

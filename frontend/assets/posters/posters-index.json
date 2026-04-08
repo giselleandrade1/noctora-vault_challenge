@@ -1,0 +1,812 @@
+[
+  {
+    "id": 40,
+    "titlePt": "A Bela e a Fera",
+    "franchisePt": "A Bela e a Fera",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Batten_-_Europa%27sFairyTales.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Batten_-_Europa%27sFairyTales.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Batten_-_Europa%27sFairyTales.jpg"
+  },
+  {
+    "id": 41,
+    "titlePt": "A Bela e a Fera",
+    "franchisePt": "A Bela e a Fera",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Batten_-_Europa%27sFairyTales.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Batten_-_Europa%27sFairyTales.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Batten_-_Europa%27sFairyTales.jpg"
+  },
+  {
+    "id": 52,
+    "titlePt": "A Freira",
+    "franchisePt": "A Freira",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/1/1b/The_Nun.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/1/1b/The_Nun.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/1/1b/The_Nun.jpg"
+  },
+  {
+    "id": 53,
+    "titlePt": "A Freira 2",
+    "franchisePt": "A Freira",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/6/63/The_Nun_II.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/6/63/The_Nun_II.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/6/63/The_Nun_II.jpg"
+  },
+  {
+    "id": 43,
+    "titlePt": "A Nova Cinderela",
+    "franchisePt": "A Nova Cinderela",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/f/f7/A-cinderella-story-poster-profile.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/f/f7/A-cinderella-story-poster-profile.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/f/f7/A-cinderella-story-poster-profile.jpg"
+  },
+  {
+    "id": 44,
+    "titlePt": "A Nova Onda do Imperador",
+    "franchisePt": "A Nova Onda do Imperador",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/1/17/Emperor%27s_New_Groove_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/1/17/Emperor%27s_New_Groove_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/1/17/Emperor%27s_New_Groove_poster.jpg"
+  },
+  {
+    "id": 45,
+    "titlePt": "A Nova Onda do Kronk",
+    "franchisePt": "A Nova Onda do Imperador",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/1/17/Emperor%27s_New_Groove_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/1/17/Emperor%27s_New_Groove_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/1/17/Emperor%27s_New_Groove_poster.jpg"
+  },
+  {
+    "id": 42,
+    "titlePt": "A Princesa e o Sapo",
+    "franchisePt": "A Princesa e o Sapo",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/f/fb/The_Princess_and_the_Frog_p%C3%B4ster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/f/fb/The_Princess_and_the_Frog_p%C3%B4ster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/f/fb/The_Princess_and_the_Frog_p%C3%B4ster.jpg"
+  },
+  {
+    "id": 12,
+    "titlePt": "Amanhecer - Parte 1",
+    "franchisePt": "A Saga Crepusculo",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/c/c2/Breaking_Dawn_Part_1_Poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/c/c2/Breaking_Dawn_Part_1_Poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/c/c2/Breaking_Dawn_Part_1_Poster.jpg"
+  },
+  {
+    "id": 13,
+    "titlePt": "Amanhecer - Parte 2",
+    "franchisePt": "A Saga Crepusculo",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/4/49/The_Twilight_Saga_Breaking_Dawn_Part_2_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/4/49/The_Twilight_Saga_Breaking_Dawn_Part_2_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/4/49/The_Twilight_Saga_Breaking_Dawn_Part_2_poster.jpg"
+  },
+  {
+    "id": 49,
+    "titlePt": "Annabelle",
+    "franchisePt": "Annabelle",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/9/90/Annabelle_film_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/9/90/Annabelle_film_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/9/90/Annabelle_film_poster.jpg"
+  },
+  {
+    "id": 50,
+    "titlePt": "Annabelle 2: A Criacao do Mal",
+    "franchisePt": "Annabelle",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/0/08/Annabelle_Creation.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/0/08/Annabelle_Creation.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/0/08/Annabelle_Creation.jpg"
+  },
+  {
+    "id": 51,
+    "titlePt": "Annabelle 3: De Volta para Casa",
+    "franchisePt": "Annabelle",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/0/07/Annabelle_Comes_Home.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/0/07/Annabelle_Comes_Home.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/0/07/Annabelle_Comes_Home.jpg"
+  },
+  {
+    "id": 81,
+    "titlePt": "As Branquelas",
+    "franchisePt": "As Branquelas",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/d/de/White_chicks.jpeg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/d/de/White_chicks.jpeg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/d/de/White_chicks.jpeg"
+  },
+  {
+    "id": 76,
+    "titlePt": "As Cronicas de Narnia: A Viagem do Peregrino da Alvorada",
+    "franchisePt": "As Cronicas de Narnia",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/d/d4/The_Voyage_of_the_Dawn_Treader_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/d/d4/The_Voyage_of_the_Dawn_Treader_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/d/d4/The_Voyage_of_the_Dawn_Treader_poster.jpg"
+  },
+  {
+    "id": 74,
+    "titlePt": "As Cronicas de Narnia: O Leao, a Feiticeira e o Guarda-Roupa",
+    "franchisePt": "As Cronicas de Narnia",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/1/10/The_Chronicles_of_Narnia_-_The_Lion%2C_the_Witch_and_the_Wardrobe.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/1/10/The_Chronicles_of_Narnia_-_The_Lion%2C_the_Witch_and_the_Wardrobe.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/1/10/The_Chronicles_of_Narnia_-_The_Lion%2C_the_Witch_and_the_Wardrobe.jpg"
+  },
+  {
+    "id": 75,
+    "titlePt": "As Cronicas de Narnia: Principe Caspian",
+    "franchisePt": "As Cronicas de Narnia",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/c/c8/Principe_Caspain_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/c/c8/Principe_Caspain_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/c/c8/Principe_Caspain_poster.jpg"
+  },
+  {
+    "id": 67,
+    "titlePt": "Atividade Paranormal",
+    "franchisePt": "Atividade Paranormal",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/5/54/Paranormal_Activity_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/5/54/Paranormal_Activity_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/5/54/Paranormal_Activity_poster.jpg"
+  },
+  {
+    "id": 68,
+    "titlePt": "Atividade Paranormal 2",
+    "franchisePt": "Atividade Paranormal",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/f/fb/Paranormal_Activity_2_Poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/f/fb/Paranormal_Activity_2_Poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/f/fb/Paranormal_Activity_2_Poster.jpg"
+  },
+  {
+    "id": 69,
+    "titlePt": "Atividade Paranormal 3",
+    "franchisePt": "Atividade Paranormal",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/b/b7/ParanormalActivity3Poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/b/b7/ParanormalActivity3Poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/b/b7/ParanormalActivity3Poster.jpg"
+  },
+  {
+    "id": 70,
+    "titlePt": "Atividade Paranormal 4",
+    "franchisePt": "Atividade Paranormal",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/2/23/Paranormal_Activity_4_Poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/2/23/Paranormal_Activity_4_Poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/2/23/Paranormal_Activity_4_Poster.jpg"
+  },
+  {
+    "id": 72,
+    "titlePt": "Atividade Paranormal: Dimensao Fantasma",
+    "franchisePt": "Atividade Paranormal",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/5/5a/Paranormal_Activity_The_Ghost_Dimension_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/5/5a/Paranormal_Activity_The_Ghost_Dimension_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/5/5a/Paranormal_Activity_The_Ghost_Dimension_poster.jpg"
+  },
+  {
+    "id": 73,
+    "titlePt": "Atividade Paranormal: Ente Proximo",
+    "franchisePt": "Atividade Paranormal",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/5/5f/Paranormal_Activity_Next_of_Kin.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/5/5f/Paranormal_Activity_Next_of_Kin.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/5/5f/Paranormal_Activity_Next_of_Kin.jpg"
+  },
+  {
+    "id": 71,
+    "titlePt": "Atividade Paranormal: Marcados pelo Mal",
+    "franchisePt": "Atividade Paranormal",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/2/23/Paranormal_Activity_-_The_Marked_Ones_2014_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/2/23/Paranormal_Activity_-_The_Marked_Ones_2014_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/2/23/Paranormal_Activity_-_The_Marked_Ones_2014_poster.jpg"
+  },
+  {
+    "id": 38,
+    "titlePt": "Branca de Neve e o Cacador",
+    "franchisePt": "Branca de Neve",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/8/8f/Snow_White_and_the_Huntsman_Poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/8/8f/Snow_White_and_the_Huntsman_Poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/8/8f/Snow_White_and_the_Huntsman_Poster.jpg"
+  },
+  {
+    "id": 37,
+    "titlePt": "Branca de Neve e os Sete Anoes",
+    "franchisePt": "Branca de Neve",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/commons/7/78/Snow_White_and_the_Seven_Dwarfs_2.png",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Snow_White_and_the_Seven_Dwarfs_2.png",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/78/Snow_White_and_the_Seven_Dwarfs_2.png"
+  },
+  {
+    "id": 30,
+    "titlePt": "Camp Rock",
+    "franchisePt": "Camp Rock",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/9/95/Camp_Rock.JPG",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/9/95/Camp_Rock.JPG",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/9/95/Camp_Rock.JPG"
+  },
+  {
+    "id": 31,
+    "titlePt": "Camp Rock 2: The Final Jam",
+    "franchisePt": "Camp Rock",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/1/1e/Camp_Rock_2_The_Final_Jam.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/1/1e/Camp_Rock_2_The_Final_Jam.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/1/1e/Camp_Rock_2_The_Final_Jam.jpg"
+  },
+  {
+    "id": 24,
+    "titlePt": "Como Treinar o Seu Dragao",
+    "franchisePt": "Como Treinar o Seu Dragao",
+    "posterPath": "/assets/posters/fallback-poster.svg",
+    "sourceUrl": "/assets/posters/fallback-poster.svg",
+    "language": "local-planejado",
+    "status": "planned-local",
+    "fallback": "/assets/posters/fallback-poster.svg"
+  },
+  {
+    "id": 25,
+    "titlePt": "Como Treinar o Seu Dragao 2",
+    "franchisePt": "Como Treinar o Seu Dragao",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/a/af/How_to_Train_Your_Dragon_2_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/a/af/How_to_Train_Your_Dragon_2_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/a/af/How_to_Train_Your_Dragon_2_poster.jpg"
+  },
+  {
+    "id": 26,
+    "titlePt": "Como Treinar o Seu Dragao 3",
+    "franchisePt": "Como Treinar o Seu Dragao",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/f/fd/How_to_Train_Your_Dragon_3_poster.png",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/f/fd/How_to_Train_Your_Dragon_3_poster.png",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/f/fd/How_to_Train_Your_Dragon_3_poster.png"
+  },
+  {
+    "id": 9,
+    "titlePt": "Crepusculo",
+    "franchisePt": "A Saga Crepusculo",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/b/b6/Twilight_%282008_film%29_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/b/b6/Twilight_%282008_film%29_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/b/b6/Twilight_%282008_film%29_poster.jpg"
+  },
+  {
+    "id": 11,
+    "titlePt": "Eclipse",
+    "franchisePt": "A Saga Crepusculo",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/d/d7/Eclipse_Theatrical_One-Sheet.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/d/d7/Eclipse_Theatrical_One-Sheet.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/d/d7/Eclipse_Theatrical_One-Sheet.jpg"
+  },
+  {
+    "id": 2,
+    "titlePt": "Harry Potter e a Camara Secreta",
+    "franchisePt": "Harry Potter",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/5/5c/Harry_Potter_and_the_Chamber_of_Secrets.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/5/5c/Harry_Potter_and_the_Chamber_of_Secrets.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/5/5c/Harry_Potter_and_the_Chamber_of_Secrets.jpg"
+  },
+  {
+    "id": 5,
+    "titlePt": "Harry Potter e a Ordem da Fenix",
+    "franchisePt": "Harry Potter",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/c/c5/Capa_HP5.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/c/c5/Capa_HP5.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/c/c5/Capa_HP5.jpg"
+  },
+  {
+    "id": 1,
+    "titlePt": "Harry Potter e a Pedra Filosofal",
+    "franchisePt": "Harry Potter",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/c/c1/Capa_HP1.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/c/c1/Capa_HP1.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/c/c1/Capa_HP1.jpg"
+  },
+  {
+    "id": 7,
+    "titlePt": "Harry Potter e as Reliquias da Morte - Parte 1",
+    "franchisePt": "Harry Potter",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/2/2d/Harry_Potter_and_the_Deathly_Hallows_%E2%80%93_Part_1.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/2/2d/Harry_Potter_and_the_Deathly_Hallows_%E2%80%93_Part_1.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/2/2d/Harry_Potter_and_the_Deathly_Hallows_%E2%80%93_Part_1.jpg"
+  },
+  {
+    "id": 8,
+    "titlePt": "Harry Potter e as Reliquias da Morte - Parte 2",
+    "franchisePt": "Harry Potter",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/d/df/Harry_Potter_and_the_Deathly_Hallows_%E2%80%93_Part_2.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/d/df/Harry_Potter_and_the_Deathly_Hallows_%E2%80%93_Part_2.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/d/df/Harry_Potter_and_the_Deathly_Hallows_%E2%80%93_Part_2.jpg"
+  },
+  {
+    "id": 4,
+    "titlePt": "Harry Potter e o Calice de Fogo",
+    "franchisePt": "Harry Potter",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/5/58/Capa_HP4.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/5/58/Capa_HP4.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/5/58/Capa_HP4.jpg"
+  },
+  {
+    "id": 6,
+    "titlePt": "Harry Potter e o Enigma do Principe",
+    "franchisePt": "Harry Potter",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/a/af/Capa_HP6.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/a/af/Capa_HP6.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/a/af/Capa_HP6.jpg"
+  },
+  {
+    "id": 3,
+    "titlePt": "Harry Potter e o Prisioneiro de Azkaban",
+    "franchisePt": "Harry Potter",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/e/eb/Capa_HP3.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/e/eb/Capa_HP3.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/e/eb/Capa_HP3.jpg"
+  },
+  {
+    "id": 14,
+    "titlePt": "Homem-Aranha",
+    "franchisePt": "Homem-Aranha",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/2/21/Web_of_Spider-Man_Vol_1_129-1.png",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/2/21/Web_of_Spider-Man_Vol_1_129-1.png",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/2/21/Web_of_Spider-Man_Vol_1_129-1.png"
+  },
+  {
+    "id": 15,
+    "titlePt": "Homem-Aranha 2",
+    "franchisePt": "Homem-Aranha",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/1/1a/Spider-Man_2.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/1/1a/Spider-Man_2.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/1/1a/Spider-Man_2.jpg"
+  },
+  {
+    "id": 16,
+    "titlePt": "Homem-Aranha 3",
+    "franchisePt": "Homem-Aranha",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/3/37/Spider-Man_3.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/3/37/Spider-Man_3.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/3/37/Spider-Man_3.jpg"
+  },
+  {
+    "id": 22,
+    "titlePt": "Homem-Aranha no Aranhaverso",
+    "franchisePt": "Homem-Aranha",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/3/33/Spider-Man_Into_the_spider-verse_poster_c%C3%B3pia.png",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/3/33/Spider-Man_Into_the_spider-verse_poster_c%C3%B3pia.png",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/3/33/Spider-Man_Into_the_spider-verse_poster_c%C3%B3pia.png"
+  },
+  {
+    "id": 23,
+    "titlePt": "Homem-Aranha: Atraves do Aranhaverso",
+    "franchisePt": "Homem-Aranha",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/b/b4/Spider-Man-_Across_the_Spider-Verse_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/b/b4/Spider-Man-_Across_the_Spider-Verse_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/b/b4/Spider-Man-_Across_the_Spider-Verse_poster.jpg"
+  },
+  {
+    "id": 19,
+    "titlePt": "Homem-Aranha: De Volta ao Lar",
+    "franchisePt": "Homem-Aranha",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/8/87/Spider-Man_Homecoming.png",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/8/87/Spider-Man_Homecoming.png",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/8/87/Spider-Man_Homecoming.png"
+  },
+  {
+    "id": 20,
+    "titlePt": "Homem-Aranha: Longe de Casa",
+    "franchisePt": "Homem-Aranha",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/0/04/Spider-man-far-from-home-poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/0/04/Spider-man-far-from-home-poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/0/04/Spider-man-far-from-home-poster.jpg"
+  },
+  {
+    "id": 21,
+    "titlePt": "Homem-Aranha: Sem Volta para Casa",
+    "franchisePt": "Homem-Aranha",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/pt/0/00/Spider-Man_No_Way_Home_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/pt/0/00/Spider-Man_No_Way_Home_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/pt/0/00/Spider-Man_No_Way_Home_poster.jpg"
+  },
+  {
+    "id": 77,
+    "titlePt": "Hotel Transilvania",
+    "franchisePt": "Hotel Transilvania",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/f/f5/HotelTransylvania.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/f/f5/HotelTransylvania.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/f/f5/HotelTransylvania.jpg"
+  },
+  {
+    "id": 78,
+    "titlePt": "Hotel Transilvania 2",
+    "franchisePt": "Hotel Transilvania",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/5/5d/Hotel_Transylvania_2_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/5/5d/Hotel_Transylvania_2_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/5/5d/Hotel_Transylvania_2_poster.jpg"
+  },
+  {
+    "id": 79,
+    "titlePt": "Hotel Transilvania 3: Ferias Monstruosas",
+    "franchisePt": "Hotel Transilvania",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/9/9e/Hotel_Transylvania_3_%282018%29_Poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/9/9e/Hotel_Transylvania_3_%282018%29_Poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/9/9e/Hotel_Transylvania_3_%282018%29_Poster.jpg"
+  },
+  {
+    "id": 80,
+    "titlePt": "Hotel Transilvania: Transformonstrao",
+    "franchisePt": "Hotel Transilvania",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/8/8b/Hotel_Transylvania_Transformania.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/8/8b/Hotel_Transylvania_Transformania.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/8/8b/Hotel_Transylvania_Transformania.jpg"
+  },
+  {
+    "id": 65,
+    "titlePt": "Inatividade Paranormal",
+    "franchisePt": "Inatividade Paranormal",
+    "posterPath": "/assets/posters/fallback-poster.svg",
+    "sourceUrl": "/assets/posters/fallback-poster.svg",
+    "language": "local-planejado",
+    "status": "planned-local",
+    "fallback": "/assets/posters/fallback-poster.svg"
+  },
+  {
+    "id": 66,
+    "titlePt": "Inatividade Paranormal 2",
+    "franchisePt": "Inatividade Paranormal",
+    "posterPath": "/assets/posters/fallback-poster.svg",
+    "sourceUrl": "/assets/posters/fallback-poster.svg",
+    "language": "local-planejado",
+    "status": "planned-local",
+    "fallback": "/assets/posters/fallback-poster.svg"
+  },
+  {
+    "id": 46,
+    "titlePt": "Invocacao do Mal",
+    "franchisePt": "Invocacao do Mal",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/8/8c/The_Conjuring_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/8/8c/The_Conjuring_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/8/8c/The_Conjuring_poster.jpg"
+  },
+  {
+    "id": 47,
+    "titlePt": "Invocacao do Mal 2",
+    "franchisePt": "Invocacao do Mal",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/2/27/The_Conjuring_2.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/2/27/The_Conjuring_2.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/2/27/The_Conjuring_2.jpg"
+  },
+  {
+    "id": 48,
+    "titlePt": "Invocacao do Mal 3: A Ordem do Demonio",
+    "franchisePt": "Invocacao do Mal",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/e/e8/The_Conjuring_-_The_Devil_Made_Me_Do_It.png",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/e/e8/The_Conjuring_-_The_Devil_Made_Me_Do_It.png",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/e/e8/The_Conjuring_-_The_Devil_Made_Me_Do_It.png"
+  },
+  {
+    "id": 10,
+    "titlePt": "Lua Nova",
+    "franchisePt": "A Saga Crepusculo",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/9/93/The_Twilight_Saga-_New_Moon_poster.JPG",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/9/93/The_Twilight_Saga-_New_Moon_poster.JPG",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/9/93/The_Twilight_Saga-_New_Moon_poster.JPG"
+  },
+  {
+    "id": 35,
+    "titlePt": "Malevola",
+    "franchisePt": "Malevola",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/5/55/Maleficent_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/5/55/Maleficent_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/5/55/Maleficent_poster.jpg"
+  },
+  {
+    "id": 36,
+    "titlePt": "Malevola: Dona do Mal",
+    "franchisePt": "Malevola",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/7/7b/Maleficent_Mistress_of_Evil_%28Official_Film_Poster%29.png",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/7/7b/Maleficent_Mistress_of_Evil_%28Official_Film_Poster%29.png",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/7/7b/Maleficent_Mistress_of_Evil_%28Official_Film_Poster%29.png"
+  },
+  {
+    "id": 27,
+    "titlePt": "Mulan",
+    "franchisePt": "Mulan",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/a/a3/Movie_poster_mulan.JPG",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/a/a3/Movie_poster_mulan.JPG",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/a/a3/Movie_poster_mulan.JPG"
+  },
+  {
+    "id": 29,
+    "titlePt": "Mulan",
+    "franchisePt": "Mulan",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/1/17/Mulan_%282020_film%29_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/1/17/Mulan_%282020_film%29_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/1/17/Mulan_%282020_film%29_poster.jpg"
+  },
+  {
+    "id": 28,
+    "titlePt": "Mulan II",
+    "franchisePt": "Mulan",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/7/70/Mulan2DVD.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/7/70/Mulan2DVD.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/7/70/Mulan2DVD.jpg"
+  },
+  {
+    "id": 39,
+    "titlePt": "O Cacador e a Rainha do Gelo",
+    "franchisePt": "Branca de Neve",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/a/ab/The_Huntsman_%E2%80%93_Winter%27s_War_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/a/ab/The_Huntsman_%E2%80%93_Winter%27s_War_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/a/ab/The_Huntsman_%E2%80%93_Winter%27s_War_poster.jpg"
+  },
+  {
+    "id": 17,
+    "titlePt": "O Espetacular Homem-Aranha",
+    "franchisePt": "Homem-Aranha",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/e/e0/The_Amazing_Spider-Man_%28film%29_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/e/e0/The_Amazing_Spider-Man_%28film%29_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/e/e0/The_Amazing_Spider-Man_%28film%29_poster.jpg"
+  },
+  {
+    "id": 18,
+    "titlePt": "O Espetacular Homem-Aranha 2",
+    "franchisePt": "Homem-Aranha",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/2/24/The_Amazing_Spider-Man_2_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/2/24/The_Amazing_Spider-Man_2_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/2/24/The_Amazing_Spider-Man_2_poster.jpg"
+  },
+  {
+    "id": 54,
+    "titlePt": "Panico",
+    "franchisePt": "Panico",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/8/86/Scream_%281996_film%29_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/8/86/Scream_%281996_film%29_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/8/86/Scream_%281996_film%29_poster.jpg"
+  },
+  {
+    "id": 58,
+    "titlePt": "Panico",
+    "franchisePt": "Panico",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/2/24/Scream2022film.jpeg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/2/24/Scream2022film.jpeg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/2/24/Scream2022film.jpeg"
+  },
+  {
+    "id": 55,
+    "titlePt": "Panico 2",
+    "franchisePt": "Panico",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/7/7f/Scream_2.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/7/7f/Scream_2.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/7/7f/Scream_2.jpg"
+  },
+  {
+    "id": 56,
+    "titlePt": "Panico 3",
+    "franchisePt": "Panico",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/1/19/Scream3_ver2.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/1/19/Scream3_ver2.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/1/19/Scream3_ver2.jpg"
+  },
+  {
+    "id": 57,
+    "titlePt": "Panico 4",
+    "franchisePt": "Panico",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/d/d8/Scream4Poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/d/d8/Scream4Poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/d/d8/Scream4Poster.jpg"
+  },
+  {
+    "id": 59,
+    "titlePt": "Panico VI",
+    "franchisePt": "Panico",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/c/c9/Scream_VI_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/c/c9/Scream_VI_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/c/c9/Scream_VI_poster.jpg"
+  },
+  {
+    "id": 34,
+    "titlePt": "Programa de Protecao para Princesas",
+    "franchisePt": "Programa de Protecao para Princesas",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/0/0d/Princess_Protection_Program_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/0/0d/Princess_Protection_Program_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/0/0d/Princess_Protection_Program_poster.jpg"
+  },
+  {
+    "id": 33,
+    "titlePt": "Teen Beach 2",
+    "franchisePt": "Teen Beach Movie",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/b/bf/Teen_Beach_2.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/b/bf/Teen_Beach_2.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/b/bf/Teen_Beach_2.jpg"
+  },
+  {
+    "id": 32,
+    "titlePt": "Teen Beach Movie",
+    "franchisePt": "Teen Beach Movie",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/0/06/Teen_Beach_Movie_poster.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/0/06/Teen_Beach_Movie_poster.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/0/06/Teen_Beach_Movie_poster.jpg"
+  },
+  {
+    "id": 60,
+    "titlePt": "Todo Mundo em Panico",
+    "franchisePt": "Todo Mundo em Panico",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/2/29/Movie_poster_for_%22Scary_Movie%22.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/2/29/Movie_poster_for_%22Scary_Movie%22.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/2/29/Movie_poster_for_%22Scary_Movie%22.jpg"
+  },
+  {
+    "id": 61,
+    "titlePt": "Todo Mundo em Panico 2",
+    "franchisePt": "Todo Mundo em Panico",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/6/61/ScaryMovie2.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/6/61/ScaryMovie2.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/6/61/ScaryMovie2.jpg"
+  },
+  {
+    "id": 62,
+    "titlePt": "Todo Mundo em Panico 3",
+    "franchisePt": "Todo Mundo em Panico",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/a/ab/Scary-movie-3-poster-3.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/a/ab/Scary-movie-3-poster-3.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/a/ab/Scary-movie-3-poster-3.jpg"
+  },
+  {
+    "id": 63,
+    "titlePt": "Todo Mundo em Panico 4",
+    "franchisePt": "Todo Mundo em Panico",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/1/11/Scary_movie_four_ver4.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/1/11/Scary_movie_four_ver4.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/1/11/Scary_movie_four_ver4.jpg"
+  },
+  {
+    "id": 64,
+    "titlePt": "Todo Mundo em Panico 5",
+    "franchisePt": "Todo Mundo em Panico",
+    "posterPath": "https://upload.wikimedia.org/wikipedia/en/9/94/ScaryMovie5.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/en/9/94/ScaryMovie5.jpg",
+    "language": "remoto",
+    "status": "remote",
+    "fallback": "https://upload.wikimedia.org/wikipedia/en/9/94/ScaryMovie5.jpg"
+  }
+]
