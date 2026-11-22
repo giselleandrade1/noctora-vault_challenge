@@ -1,4 +1,4 @@
-# Noctora Vault
+# Noctora Vault 
 
 Noctora Vault e uma plataforma fullstack premium de recomendacao e biblioteca de filmes com foco em terror, fantasia, romance teen, animacao, aventura e sagas iconicas. O projeto combina experiencia cinematografica autoral com organizacao por franquia, saga, ordem alfabetica e similaridade.
 
